@@ -61,7 +61,7 @@ const resetDefault = () => {
     score = 0;
     totalScore.fill(false);
 
-    // Null references (NOW useful)
+    // Null references
     startBtn = newPage = resultPage = homePage = null;
 
     numberForQuestion = mainAnsBox = null;
